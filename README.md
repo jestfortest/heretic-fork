@@ -100,6 +100,15 @@ heretic Qwen/Qwen3-4B-Instruct-2507
 > this repository instead (including fork-specific changes), use
 > `uv run heretic ...` from the repository root.
 
+On a fresh macOS or Linux machine, you can skip the manual setup and just run
+
+```sh
+./start.sh Qwen/Qwen3-4B-Instruct-2507
+```
+
+which installs `uv` if it is missing, installs all pinned dependencies into a
+local virtual environment, and starts Heretic with the arguments you pass.
+
 Replace `Qwen/Qwen3-4B-Instruct-2507` with whatever model you want to process.
 **By default, Heretic performs censorship removal (refusal suppression).**
 If you want to do something else, choose one of the configuration files linked
